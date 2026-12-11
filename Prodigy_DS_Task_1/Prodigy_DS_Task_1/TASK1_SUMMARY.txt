@@ -1,0 +1,3 @@
+Task 1 completed as a reproducible learning project.
+The included script reads the CSV, inspects and cleans the data, creates a histogram and a horizontal bar chart, and prints key findings.
+Review the work and make sure you understand each step before submitting it.
